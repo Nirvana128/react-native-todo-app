@@ -1,0 +1,18 @@
+export const COLORS = {
+  authBg: "#2B8CB8",
+  authButton: "#267DA6",
+  white: "#FFFFFF",
+  inputBorder: "#D1D5DB",
+  textDark: "#1F2937",
+  textGray: "#6B7280",
+  todoBg: "#18191C",
+  todoCard: "#24262B",
+  todoInputBg: "#2E3138",
+  todoAccent: "#5E81F4",
+  textLight: "#F9FAFB",
+  textMuted: "#9CA3AF",
+  borderDark: "#32353E",
+  success: "#10B981",
+  warning: "#F59E0B",
+  danger: "#EF4444",
+};
